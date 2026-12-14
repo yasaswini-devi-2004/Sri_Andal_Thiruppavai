@@ -210,7 +210,7 @@ function YouTubePlayer({ item }) {
 function PaasuramCard({ item, highlighted }) {
   return (
     <article
-      className={`paasuram-card reveal${highlighted ? " is-highlighted" : ""}`}
+      className={`paasuram-card${highlighted ? " is-highlighted" : ""}`}
       id={`paasuram-${item.id}`}
     >
       <div className="card-topline">
