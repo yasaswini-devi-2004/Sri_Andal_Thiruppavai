@@ -1,0 +1,31 @@
+export const andalStory = {
+  introduction: [
+    "Andal, also called as Godadevi, is an important female figure in South India and she is considered to be the only female avatar of the twelve Alvar saints in South India. She is often remembered for her pure love and devotion towards the lord.",
+    "Andal is remembered for her poetry, in which she often strikes autobiographical notes about her love for her Lord. She describes herself as a young girl, still not fully mature, pining away for Him. She beseeches her friends, the god of love, and even animals for help in her quest to attain Him.",
+    "Finally, she describes her good fortune of being the daughter of Vishnucitta, the best of the devout, who lives in Srivilliputtur and adores the Lord.",
+    "Today, the tulasi garden in which she was found is preserved in Srivilliputtur. Vishnucitta’s house, adjacent to Lord Vishnu’s temple, has been converted into a temple in honor of Andal and contains the well in which she admired her reflection while wearing the Lord’s garlands.",
+    "We bring to you the story of this pious woman.",
+  ],
+  historyAndEarlyLife: [
+    "As a young woman, she fell in love with Lord Vishnu and refused to wed any mortal man. In her songs, she asks for His embrace, demands His caress. She rejects everything and everyone else.",
+    "A woman with agency around the eighth century! Andal was devoted, yet audacious. A fascinating woman! One can know her only through her works. Language may be a barrier though, and literal translations fall short.",
+    "Andal was found as an infant by Vishnucittan, also known as Periyalvar (the Elder Alvar). She was called Kodhai – garland/given by the lord. She grew up in the temple town of Srivilliputhur and became known as Andal – she who ruled.",
+    "Andal is often regarded as a 10th century Tamil poet who is revered as a saint in the southern parts of India. Also, she is considered as one of the twelve Alvars (saints) and the only woman Alvar (saint) of Vaishnavism (a cult devoted to Lord Vishnu).",
+    "She is also believed to be an incarnation of Sri Bhumi Devi, the Divine Consort of Narayana (an incarnation of Lord Vishnu).",
+    "Andal Thiruppavai, the compilation of devotional poems sung by her, is still recited by devotees during the month of Margazhi.",
+    "Life story of Andal tells us that a person named Vishnucitta found her, as a little baby girl, under a Tulsi plant in the temple garden of Srivilliputtur. He gave her the name of Goda, meaning ‘the gift of Earth’.",
+    "Vishnucitta brought her up in an atmosphere of love and devotion towards the Lord. The intensity of her love and dedication towards the Lord grew so much that she decided to marry Sri Ranganatha, a form of Lord Vishnu.",
+  ],
+  andalAndRanganatha: [
+    "The biography of Andal reflected many legends about Andal, one of them being how she grew with a constant determination to marry Lord Ranganatha.",
+    "She also started making a unique offering to the Lord.",
+    "She used to wear a flower garland first herself and then offer it to God. As an explanation, she said that first wanted to see whether the garland looked good or not by wearing it herself and looking in the mirror.",
+    "Only after she was convinced that the garland looked nice, did she offer it to God.",
+    "That’s how she is now regarded and remembered for her love and devotion towards the lord.",
+    "One day, her father saw her doing this and admonished her from repeating this act.",
+    "Godadevi made a new garland for the Lord.",
+    "It is said that the same night, Vishnucitta received a vision from the Lord, who told him that He heartily accepted Godadevi’s offerings.",
+    "From that day onwards, Godadevi came to be known as “Andal”.",
+    "When translated her name means ‘the woman who rules over the lord’.",
+  ],
+};
