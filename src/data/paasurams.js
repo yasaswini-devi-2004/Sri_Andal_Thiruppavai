@@ -1,6 +1,6 @@
 const sourceUrlFor = (id) => {
   const archive = id <= 17 ? "2022/12" : id <= 29 ? "2023/01" : "2023/02";
-  const mobileQuery = id === 30 ? "" : "?m=1";
+  const mobileQuery = "?m=1";
   return `https://www.mahavishnuinfo.org/${archive}/thiruppavai-in-english-and-meaning-${id}.html${mobileQuery}`;
 };
 
